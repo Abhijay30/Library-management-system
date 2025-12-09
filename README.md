@@ -2,7 +2,6 @@
 
 A modern, full-stack library management system built with Spring Boot and React. Manage books, members, and borrowing operations with an intuitive and beautiful user interface.
 
-![Library Management System](https://img.shields.io/badge/Spring%20Bootbrightgreen) ![React](https://img.shields.io/badge/React-blue) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL%2B-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
 ## ✨ Features
 
