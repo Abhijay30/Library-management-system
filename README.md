@@ -37,7 +37,7 @@ A modern, full-stack library management system built with Spring Boot and React.
 ## 🛠️ Tech Stack
 
 ### Backend
-- **Spring Boot 3.2.0** - Java framework
+- **Spring Boot ** - Java framework
 - **Spring Data JPA** - Database operations
 - **PostgreSQL** - Database
 - **Maven** - Dependency management
